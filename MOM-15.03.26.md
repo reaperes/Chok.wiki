@@ -10,4 +10,3 @@
 - DB - 민주, 남훈
 - 서버 - 남훈, 종운
 
-![](http://astomusic.dothome.co.kr/CDN/first_plan2.jpg)
