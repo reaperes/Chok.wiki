@@ -14,3 +14,4 @@
 
 ### 스터디 자료
 - [[Twitter API | Twitter API]]
+- [[Mysql 한글 설정 방법 | Mysql 한글 설정 방법]]
